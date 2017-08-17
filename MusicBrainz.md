@@ -4,16 +4,18 @@ Faire une recherche du disque avec Google.
 
 Ouvrir la ou les parutions (release) qui semblent correspondre.
 
-Exemple : <https://musicbrainz.org/release/1f8d308c-59d2-4493-a642-7e819dab2e38/discids>
+> Exemple : <https://musicbrainz.org/release/1f8d308c-59d2-4493-a642-7e819dab2e38/discids>
 
 Vérifier la durée du ou des disques dans l'onglet "ID de disque". N'oubliez pas :
 * Le disque a peut-être un silence de 2s au début, mais pas la vidéo => durée différente de 2s
 * Démarrer la dernière piste au temps indiqué par MusicBrainz dans YouTube
 
-Exemple de liste de pistes : <https://musicbrainz.org/cdtoc/jJyA7MwyPP84MaTI9pPTwjoV3Xk->
+> Exemple de liste de pistes : <https://musicbrainz.org/cdtoc/jJyA7MwyPP84MaTI9pPTwjoV3Xk->
 
 Noter l'id FreeDB puis faire une recherche de cet ID à cette URL : <http://www.freedb.org/freedb_discid_check.php>
 
-Copier tout ce qui se trouve après `http://www.freedb.org/freedb/` dans l'URL trouvée. Au format `<genre>/<id>`. Exemple : `http://www.freedb.org/freedb/soundtrack/200d0313` donne `soundtrack/200d0313`.
+Copier tout ce qui se trouve après `http://www.freedb.org/freedb/` dans l'URL trouvée. Au format `<genre>/<id>`.
+
+> Exemple : `http://www.freedb.org/freedb/soundtrack/200d0313` donne `soundtrack/200d0313`.
 
 Télécharger la cuesheet à l'URL suivante : `http://regeert.nl/cuesheet/?id=<genre>/<id>`
