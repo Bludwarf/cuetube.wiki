@@ -24,3 +24,7 @@ Ouvrir la cuesheet avec un éditeur de texte en remplaçant :
 * FILE (la partie entre guillemets) par l'URL complète de la vidéo sur YouTube
 
 Faire un reload de cuetube
+
+# Picard
+
+Installer le plugin [cuesheet](https://picard.musicbrainz.org/plugins/)
