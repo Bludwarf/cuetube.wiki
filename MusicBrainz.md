@@ -1,4 +1,4 @@
-# Ajout d'un disque depuis MusicBrainz
+# Ajout d'une vidéo multipiste depuis MusicBrainz
 
 Faire une recherche du disque avec Google.
 
@@ -25,7 +25,7 @@ Ouvrir la cuesheet avec un éditeur de texte en remplaçant :
 
 Faire un reload de cuetube
 
-# Ajout d'un disque avec Picard
+# Ajout d'une vidéo multipiste avec Picard
 
 Installer Picard en activant les plugins.
 
@@ -36,3 +36,14 @@ Faire une recherche du disque avec le champs en haut à droite.
 Une fois l'album trouvé cliquer sur le bouton vert `TAGGER`, l'album apparait dans Picard.
 
 Clic droit sur l'album > Plugins > Generate cuesheet
+
+Ouvrir la cuesheet avec un éditeur de texte en remplaçant :
+* FILE (la partie entre guillemets) par l'URL complète de la vidéo sur YouTube
+
+La sauvegarder dans `client/cues`.
+
+# Ajout d'une playlist avec Picard
+
+Suivre la même procédure que pour une vidéo multipiste (ci-dessus) en s'arrêtant juste avant la copie du fichier cue dans `client/cues`. Sauvegarder à la place le fichier dans un autre endroit.
+
+En effet il vaut mieux d'abord importer la playlist dans cuetube puis modifier le fichier cue créé pour ajouter les informations obtenues de Picard.
