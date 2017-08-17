@@ -47,3 +47,12 @@ La sauvegarder dans `client/cues`.
 Suivre la même procédure que pour une vidéo multipiste (ci-dessus) en s'arrêtant juste avant la copie du fichier cue dans `client/cues`. Sauvegarder à la place le fichier dans un autre endroit.
 
 En effet il vaut mieux d'abord importer la playlist dans cuetube puis modifier le fichier cue créé pour ajouter les informations obtenues de Picard.
+
+Informations Picard à ajouter au fichier généré par cuetube :
+* `REM MUSICBRAINZ_ALBUM_ID <ALBUM_ID>` pour retrouver l'album à l'URL `https://musicbrainz.org/release/<ALBUM_ID>`
+* `REM MUSICBRAINZ_ALBUM_ARTIST_ID <ARTIST_ID>` _(optionnel)_
+* `REM DATE <YYYY-MM-DD>`
+
+Puis pour chaque vidéo :
+* `REM MUSICBRAINZ_TRACK_ID <TRACK_ID>` _(optionnel)_
+* `REM MUSICBRAINZ_ARTIST_ID <ARTIST_ID>` _(optionnel)_
