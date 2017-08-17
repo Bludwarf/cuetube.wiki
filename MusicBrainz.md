@@ -18,4 +18,4 @@ Copier tout ce qui se trouve après `http://www.freedb.org/freedb/` dans l'URL t
 
 > Exemple : `http://www.freedb.org/freedb/soundtrack/200d0313` donne `soundtrack/200d0313`.
 
-Télécharger la cuesheet à l'URL suivante : `http://regeert.nl/cuesheet/?id=<genre>/<id>`
+Télécharger la cuesheet à l'URL suivante : `http://regeert.nl/cuesheet/?id=<genre>/<id>` dans le dossier `client/cues` en la renommant avec l'id de la vidéo YouTube.
