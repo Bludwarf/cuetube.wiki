@@ -25,6 +25,14 @@ Ouvrir la cuesheet avec un éditeur de texte en remplaçant :
 
 Faire un reload de cuetube
 
-# Picard
+# Ajout d'un disque avec Picard
 
-Installer le plugin [cuesheet](https://picard.musicbrainz.org/plugins/)
+Installer Picard en activant les plugins.
+
+Dans les options de Picard, section plugins installer "Generate Cuesheet" puis le cocher.
+
+Faire une recherche du disque avec le champs en haut à droite.
+
+Une fois l'album trouvé cliquer sur le bouton vert `TAGGER`, l'album apparait dans Picard.
+
+Clic droit sur l'album > Plugins > Generate cuesheet
