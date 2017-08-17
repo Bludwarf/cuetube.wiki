@@ -4,6 +4,8 @@ Faire une recherche du disque avec Google.
 
 Ouvrir la ou les parutions (release) qui semblent correspondre.
 
+Exemple : <https://musicbrainz.org/release/1f8d308c-59d2-4493-a642-7e819dab2e38/discids>
+
 Vérifier la durée du ou des disques dans l'onglet "ID de disque". N'oubliez pas :
 * Le disque a peut-être un silence de 2s au début, mais pas la vidéo => durée différente de 2s
 * Démarrer la dernière piste au temps indiqué par MusicBrainz dans YouTube
