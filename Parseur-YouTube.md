@@ -2,4 +2,6 @@
 
 Exemples de query params YouTube :
 
-* `v=OgAIFnxw4fo&list=OLAK5uy_l9qWUZouBawpGPTQBmNY8DEeV62TRiuPg&index=2` : Vidéo parmi une playlist ou un album
+* `https://www.youtube.com/watch?v=1_l-5COcxCE` : Lien le plus simple vers une vidéo isolée
+* `https://www.youtube.com/watch?v=1_l-5COcxCE&list=PLlnCCMRPTrS0nbXXyKpGz-oEJpbT_9fS5&index=21` : Vidéo parmi une playlist ou un album
+* `https://youtu.be/1_l-5COcxCE?si=GLLRloKaXHT_1OJC` : Lien court qui mène à `https://www.youtube.com/watch?v=1_l-5COcxCE`
