@@ -18,3 +18,7 @@
 3. Scanner le QRCode avec le mobile, pour copier l'ID du disque
 4. Ouvrir CueTube sur le mobile
 5. Ajouter le disque en collant l'ID du disque
+
+## V3
+
+Trouver une version qui ne nécessite pas que les cues existe déjà dans le dépôt !
