@@ -1,5 +1,7 @@
 # Ajout de disque
 
+## V1
+
 1. Créer le disque sur un PC avec Firefox et le sauvegarder
 2. Copier ses données depuis le Local Storage du PC
 3. Ouvrir CueTube sur le mobile
@@ -8,3 +10,11 @@
 6. Ouvrir le lien de la vidéo sur le PC et envoyer le lien vers le mobile
 7. Copier le lien sur le mobile
 8. Ajouter le disque via le lien copié
+
+## V2
+
+1. Créer le disque sur un PC avec Firefox et le sauvegarder
+2. Générer un QRCode de l'ID du disque
+3. Scanner le QRCode avec le mobile, pour copier l'ID du disque
+4. Ouvrir CueTube sur le mobile
+5. Ajouter le disque en collant l'ID du disque
