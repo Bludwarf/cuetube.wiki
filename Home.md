@@ -1,1 +1,2 @@
-Welcome to the cuetube wiki!
+- [Dépôt des cues](https://github.com/Bludwarf/youtube-cues)
+  - Avant la #193, les cues se trouvent dans la branche `cues` ([exemple](https://raw.githubusercontent.com/Bludwarf/cuetube/cues/1/L/H/1LH4vnrM-Vs.cue))
