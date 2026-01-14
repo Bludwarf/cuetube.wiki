@@ -14,7 +14,7 @@
 ## V2
 
 1. Créer le disque sur un PC avec Firefox et le sauvegarder
-2. Générer un QRCode de l'ID du disque
+2. Générer un QRCode de l'URL YouTube du disque (ou va l'appeler l'ID, mais ce serait plus court avec le vrai ID YouTube)
 3. Scanner le QRCode avec le mobile, pour copier l'ID du disque
 4. Ouvrir CueTube sur le mobile
 5. Ajouter le disque en collant l'ID du disque
