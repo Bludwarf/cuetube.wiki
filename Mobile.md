@@ -21,4 +21,10 @@
 
 ## V3
 
-Trouver une version qui ne nécessite pas que les cues existe déjà dans le dépôt !
+Étape préalable aux autres versions, pour mettre à jour [youtube-cues](/Bludwarf/youtube-cues) : 
+
+1. Cloner le dépôt à mettre à jour
+2. Télécharger le dossier Google Drive contenant les disques ([exemple](https://drive.google.com/drive/u/0/folders/1WKl0QTL-qjKwQXmuZJWzSwZrzf0xxsYo))
+3. Dézipper dans un dossier temporaire
+4. Répartir les fichiers dans 3 niveaux de dossiers en fonction des 3 premières lettres du nom du fichier (exemple : `ABC.cue` -> `A/B/C/ABC.cue`)
+5. Commit/push
