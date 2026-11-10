@@ -32,6 +32,10 @@ Faire un reload de cuetube
   - https://github.com/Borewit/musicbrainz-api
   - https://github.com/maxkueng/node-musicbrainz
 
+# OAuth2
+
+Pour éviter les erreurs de CORS on envoie le token dans le body, comme indiqué dans la [doc](https://musicbrainz.org/doc/Development/OAuth2).
+
 # Ajout d'une vidéo multipiste avec Picard
 
 Installer Picard en activant les plugins.
