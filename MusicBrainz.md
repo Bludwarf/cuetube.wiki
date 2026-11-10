@@ -28,6 +28,9 @@ Faire un reload de cuetube
 # Exemples MusicBrainz
 
 - Collection [Jeux vidéos](https://beta.musicbrainz.org/collection/e2dd78ec-2f62-41a2-bb84-4f5d83b27d98)
+- Libs JS:
+  - https://github.com/Borewit/musicbrainz-api
+  - https://github.com/maxkueng/node-musicbrainz
 
 # Ajout d'une vidéo multipiste avec Picard
 
