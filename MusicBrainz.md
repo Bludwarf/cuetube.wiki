@@ -25,6 +25,10 @@ Ouvrir la cuesheet avec un éditeur de texte en remplaçant :
 
 Faire un reload de cuetube
 
+# Exemples MusicBrainz
+
+- Collection [Jeux vidéos](https://beta.musicbrainz.org/collection/e2dd78ec-2f62-41a2-bb84-4f5d83b27d98)
+
 # Ajout d'une vidéo multipiste avec Picard
 
 Installer Picard en activant les plugins.
